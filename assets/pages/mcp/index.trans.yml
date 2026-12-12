@@ -31,3 +31,339 @@ fr:
     name: 'Nom'
     type: 'Type'
     description: 'Description'
+
+zh:
+  page_title: MCP服务器
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 对于代理：MCP服务器的API工具，通过HTTP进行身份验证，像所有API调用一样。
+  section_endpoint: 访问点
+  authentication: 通过账户的API令牌在Authorization头中进行身份验证，像API一样。
+  section_tools: 工具
+  no_tools: '目前没有声明的工具：应用程序在其服务上声明它们（#[McpTool]）。'
+  read_only: 只读
+  required: 必需
+  section_arguments: 参数
+  column:
+    name: 名称
+    type: 类型
+    description: 描述
+
+ar:
+  page_title: 'خادم MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'بالنسبة للوكلاء: واجهة برمجة التطبيقات كأدوات لخادم MCP، عبر HTTP، مصادق عليها مثل أي استدعاء لواجهة برمجة التطبيقات.'
+  section_endpoint: 'نقطة الوصول'
+  authentication: 'مصادق عليه بواسطة توكن واجهة برمجة التطبيقات لحساب، في رأس Authorization، مثل واجهة برمجة التطبيقات.'
+  section_tools: أدوات
+  no_tools: 'لا توجد أدوات معلنة حتى الآن: التطبيق يعلن عنها في خدماته (#[McpTool]).'
+  read_only: 'قراءة فقط'
+  required: مطلوب
+  section_arguments: المعطيات
+  column:
+    name: الاسم
+    type: النوع
+    description: الوصف
+
+hi:
+  page_title: 'एमसीपी सर्वर'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'एजेंट्स के लिए: एक एमसीपी सर्वर के लिए एपीआई, HTTP में, एपीआई को कॉल करने के रूप में प्रमाणीकृत।'
+  section_endpoint: एंडपॉइंट
+  authentication: 'एक खाते के एपीआई टोकन द्वारा प्रमाणीकृत, Authorization हेडर में, जैसे कि एपीआई।'
+  section_tools: उपकरण
+  no_tools: 'अभी तक कोई उपकरण घोषित नहीं किया गया: एप्लिकेशन इन्हें अपनी सेवाओं (#[McpTool]) पर घोषित करता है।'
+  read_only: 'केवल पढ़ने के लिए'
+  required: आवश्यक
+  section_arguments: आर्गुमेंट्स
+  column:
+    name: नाम
+    type: प्रकार
+    description: विवरण
+
+he:
+  page_title: 'שרת MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'לסוכנים: ה-API ככלי של שרת MCP, ב-HTTP, מאומת כמו כל קריאה ל-API.'
+  section_endpoint: 'נקודת גישה'
+  authentication: 'מאומת על ידי טוקן ה-API של חשבון, בכותרת Authorization, כמו ה-API.'
+  section_tools: כלים
+  no_tools: 'אין כלי מוכר בשלב זה: האפליקציה מכריזה עליהם בשירותים שלה (#[McpTool]).'
+  read_only: 'קריאה בלבד'
+  required: נדרש
+  section_arguments: ארגומנטים
+  column:
+    name: שם
+    type: סוג
+    description: תיאור
+
+fa:
+  page_title: 'سرور MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'برای نمایندگان: API در ابزارهای یک سرور MCP، به صورت HTTP، مانند هر تماس با API احراز هویت شده است.'
+  section_endpoint: 'نقطه دسترسی'
+  authentication: 'با توکن API یک حساب کاربری، در هدر Authorization، احراز هویت شده است، مانند API.'
+  section_tools: ابزارها
+  no_tools: 'هیچ ابزاری در حال حاضر اعلام نشده است: برنامه آن‌ها را در خدمات خود اعلام می‌کند (#[McpTool]).'
+  read_only: 'فقط خواندنی'
+  required: ضروری
+  section_arguments: آرگومان‌ها
+  column:
+    name: نام
+    type: نوع
+    description: توضیحات
+
+ur:
+  page_title: 'ایم سی پی سرور'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'ایجنٹس کے لیے: ایک ایم سی پی سرور کی ای پی آئی کے ٹولز، ایچ ٹی ٹی پی میں، جیسے کہ ای پی آئی کے لیے ہر کال کی توثیق کی گئی ہے۔'
+  section_endpoint: 'اینڈ پوائنٹ'
+  authentication: 'ای پی آئی کے اکاؤنٹ کے ٹوکن کے ذریعے توثیق شدہ، ہیڈر میں Authorization میں، جیسا کہ ای پی آئی۔'
+  section_tools: ٹولز
+  no_tools: 'اس وقت کوئی ٹول درج نہیں ہے: ایپلیکیشن انہیں اپنی خدمات پر درج کرتی ہے (#[McpTool])۔'
+  read_only: 'صرف پڑھیں'
+  required: ضروری
+  section_arguments: دلائل
+  column:
+    name: نام
+    type: قسم
+    description: تفصیل
+
+ja:
+  page_title: MCPサーバー
+  page_icon: 'ph:bold/plugs-connected'
+  intro: エージェント向け：MCPサーバーのAPI、HTTPで、API呼び出しと同様に認証されています。
+  section_endpoint: エンドポイント
+  authentication: APIトークンで認証されたアカウントのAuthorizationヘッダー内のように、APIとして。
+  section_tools: ツール
+  no_tools: '現在宣言されたツールはありません：アプリケーションはそのサービスでツールを宣言します(#[McpTool])。'
+  read_only: 読み取り専用
+  required: 必須
+  section_arguments: 引数
+  column:
+    name: 名前
+    type: タイプ
+    description: 説明
+
+ko:
+  page_title: 'MCP 서버'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: '에이전트를 위한: MCP 서버의 API, HTTP를 통해, API 호출과 같이 인증됩니다.'
+  section_endpoint: 엔드포인트
+  authentication: '계정의 API 토큰으로 인증되며, Authorization 헤더에 포함되어야 합니다, API와 같이.'
+  section_tools: 도구
+  no_tools: '현재 선언된 도구가 없습니다: 애플리케이션이 서비스에서 이를 선언합니다 (#[McpTool]).'
+  read_only: '읽기 전용'
+  required: 필수
+  section_arguments: 인수
+  column:
+    name: 이름
+    type: 유형
+    description: 설명
+
+bn:
+  page_title: 'এমসিপি সার্ভার'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'এজেন্টদের জন্য: একটি এমসিপি সার্ভারের জন্য HTTP-তে প্রমাণীকৃত API টুল হিসাবে।'
+  section_endpoint: 'অ্যাক্সেস পয়েন্ট'
+  authentication: 'API টোকেন দ্বারা প্রমাণীকৃত একটি অ্যাকাউন্টের, অথরাইজেশন হেডারে, যেমন API।'
+  section_tools: টুলস
+  no_tools: 'এখন পর্যন্ত কোনো টুল ঘোষণা করা হয়নি: অ্যাপ্লিকেশন সেগুলো তার পরিষেবায় ঘোষণা করে (#[McpTool]).'
+  read_only: 'শুধুমাত্র পড়া'
+  required: প্রয়োজনীয়
+  section_arguments: আর্গুমেন্টস
+  column:
+    name: নাম
+    type: প্রকার
+    description: বিবরণ
+
+th:
+  page_title: 'เซิร์ฟเวอร์ MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'สำหรับตัวแทน: API ในเครื่องมือของเซิร์ฟเวอร์ MCP, ผ่าน HTTP, ยืนยันตัวตนเหมือนกับการเรียก API ทั้งหมด.'
+  section_endpoint: จุดเข้าถึง
+  authentication: 'ยืนยันตัวตนด้วยโทเคน API ของบัญชี, ในส่วนหัว Authorization, เหมือนกับ API.'
+  section_tools: เครื่องมือ
+  no_tools: 'ไม่มีเครื่องมือที่ประกาศในขณะนี้: แอปพลิเคชันจะประกาศเครื่องมือเหล่านี้ในบริการของตน (#[McpTool]).'
+  read_only: อ่านอย่างเดียว
+  required: จำเป็น
+  section_arguments: พารามิเตอร์
+  column:
+    name: ชื่อ
+    type: ประเภท
+    description: คำอธิบาย
+
+de:
+  page_title: MCP-Server
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Für Agenten: die API als Werkzeug eines MCP-Servers, über HTTP, authentifiziert wie jeder API-Aufruf.'
+  section_endpoint: Endpunkt
+  authentication: 'Authentifiziert durch den API-Token eines Kontos im Authorization-Header, wie die API.'
+  section_tools: Werkzeuge
+  no_tools: 'Derzeit sind keine Werkzeuge deklariert: die Anwendung deklariert sie in ihren Diensten (#[McpTool]).'
+  read_only: schreibgeschützt
+  required: erforderlich
+  section_arguments: Argumente
+  column:
+    name: Name
+    type: Typ
+    description: Beschreibung
+
+fi:
+  page_title: MCP-palvelin
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Agentteja varten: MCP-palvelimen API työkaluina, HTTP:ssä, todennettu kuten mikä tahansa API-kutsu.'
+  section_endpoint: Päätepiste
+  authentication: 'Todennettu API-tilin tokenilla, Authorization-otsikossa, kuten API:ssa.'
+  section_tools: Työkalut
+  no_tools: 'Ei vielä ilmoitettu työkaluja: sovellus ilmoittaa ne palveluissaan (#[McpTool]).'
+  read_only: 'vain luku'
+  required: vaaditaan
+  section_arguments: Argumentit
+  column:
+    name: Nimi
+    type: Tyyppi
+    description: Kuvaus
+
+ru:
+  page_title: 'Сервер MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Для агентов: API в инструментах сервера MCP, по HTTP, аутентифицировано как любой вызов к API.'
+  section_endpoint: 'Точка доступа'
+  authentication: 'Аутентифицировано с помощью токена API аккаунта в заголовке Authorization, как и API.'
+  section_tools: Инструменты
+  no_tools: 'На данный момент нет заявленных инструментов: приложение заявляет их на своих сервисах (#[McpTool]).'
+  read_only: 'только для чтения'
+  required: обязательно
+  section_arguments: Аргументы
+  column:
+    name: Название
+    type: Тип
+    description: Описание
+
+pl:
+  page_title: 'Serwer MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Dla agentów: API jako narzędzie serwera MCP, w HTTP, uwierzytelnione jak każde wywołanie API.'
+  section_endpoint: 'Punkt dostępu'
+  authentication: 'Uwierzytelniony za pomocą tokena API konta, w nagłówku Authorization, jak API.'
+  section_tools: Narzędzia
+  no_tools: 'Brak zadeklarowanych narzędzi na razie: aplikacja deklaruje je na swoich usługach (#[McpTool]).'
+  read_only: 'tylko do odczytu'
+  required: wymagane
+  section_arguments: Argumenty
+  column:
+    name: Nazwa
+    type: Typ
+    description: Opis
+
+es:
+  page_title: 'Servidor MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Para los agentes: la API como herramienta de un servidor MCP, mediante HTTP, autenticada como cualquier llamada a la API.'
+  section_endpoint: 'Punto de acceso'
+  authentication: 'Autenticado por el token de API de una cuenta, en el encabezado Authorization, como la API.'
+  section_tools: Herramientas
+  no_tools: 'Ninguna herramienta declarada por el momento: la aplicación las declara en sus servicios (#[McpTool]).'
+  read_only: 'solo lectura'
+  required: requerido
+  section_arguments: Argumentos
+  column:
+    name: Nombre
+    type: Tipo
+    description: Descripción
+
+it:
+  page_title: 'Server MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: "Per gli agenti: l'API come strumento di un server MCP, in HTTP, autenticata come ogni chiamata all'API."
+  section_endpoint: Endpoint
+  authentication: "Autenticato tramite il token API di un account, nell'intestazione Authorization, come l'API."
+  section_tools: Strumenti
+  no_tools: "Nessuno strumento dichiarato al momento: l'applicazione li dichiara sui suoi servizi (#[McpTool])."
+  read_only: 'solo lettura'
+  required: richiesto
+  section_arguments: Argomenti
+  column:
+    name: Nome
+    type: Tipo
+    description: Descrizione
+
+pt_BR:
+  page_title: 'Servidor MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Para os agentes: a API em ferramentas de um servidor MCP, em HTTP, autenticada como qualquer chamada à API.'
+  section_endpoint: 'Ponto de acesso'
+  authentication: 'Autenticado pelo token da API de uma conta, no cabeçalho Authorization, como a API.'
+  section_tools: Ferramentas
+  no_tools: 'Nenhuma ferramenta declarada até agora: o aplicativo as declara em seus serviços (#[McpTool]).'
+  read_only: 'somente leitura'
+  required: obrigatório
+  section_arguments: Argumentos
+  column:
+    name: Nome
+    type: Tipo
+    description: Descrição
+
+tr:
+  page_title: 'MCP Sunucusu'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: "Ajanlar için: bir MCP sunucusunun API'si, HTTP üzerinden, API'ye yapılan tüm çağrılar gibi kimlik doğrulamalıdır."
+  section_endpoint: 'Erişim noktası'
+  authentication: "API'nin kimlik doğrulaması, bir hesabın API token'ı ile, Authorization başlığında yapılır, API gibi."
+  section_tools: Araçlar
+  no_tools: 'Şu anda bildirilen araç yok: uygulama bunları hizmetlerinde bildirir (#[McpTool]).'
+  read_only: 'sadece okunur'
+  required: gerekli
+  section_arguments: Argümanlar
+  column:
+    name: İsim
+    type: Tür
+    description: Açıklama
+
+vi:
+  page_title: 'Máy chủ MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Dành cho các đại lý: api trong công cụ của một máy chủ MCP, qua HTTP, được xác thực như mọi lời gọi đến api.'
+  section_endpoint: 'Điểm truy cập'
+  authentication: 'Được xác thực bởi token api của một tài khoản, trong tiêu đề Authorization, như api.'
+  section_tools: 'Công cụ'
+  no_tools: 'Chưa có công cụ nào được khai báo: ứng dụng sẽ khai báo chúng trên các dịch vụ của mình (#[McpTool]).'
+  read_only: 'chỉ đọc'
+  required: 'bắt buộc'
+  section_arguments: 'Tham số'
+  column:
+    name: Tên
+    type: Loại
+    description: 'Mô tả'
+
+id:
+  page_title: 'Server MCP'
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Untuk agen: API sebagai alat dari server MCP, menggunakan HTTP, terautentikasi seperti semua panggilan ke API.'
+  section_endpoint: Endpoint
+  authentication: 'Terautentikasi dengan token API dari akun, di header Authorization, seperti API.'
+  section_tools: Alat
+  no_tools: 'Tidak ada alat yang dinyatakan saat ini: aplikasi menyatakannya di layanannya (#[McpTool]).'
+  read_only: 'hanya baca'
+  required: diperlukan
+  section_arguments: Argumen
+  column:
+    name: Nama
+    type: Tipe
+    description: Deskripsi
+
+nl:
+  page_title: MCP-server
+  page_icon: 'ph:bold/plugs-connected'
+  intro: 'Voor agenten: de API als tools van een MCP-server, via HTTP, authentiek zoals elke API-aanroep.'
+  section_endpoint: Toegankelijkheidspunt
+  authentication: 'Geauthenticeerd met de API-token van een account, in de Authorization-header, zoals de API.'
+  section_tools: Tools
+  no_tools: 'Geen tools tot nu toe verklaard: de applicatie verklaart ze op zijn diensten (#[McpTool]).'
+  read_only: 'alleen lezen'
+  required: vereist
+  section_arguments: Argumenten
+  column:
+    name: Naam
+    type: Type
+    description: Beschrijving

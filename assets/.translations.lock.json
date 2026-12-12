@@ -1,0 +1,1136 @@
+{
+    "pages/mcp/index.ar.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.bn.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.de.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.es.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.fa.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.fi.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.he.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.hi.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.id.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.it.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.ja.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.ko.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.nl.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.pl.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.pt_BR.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.ru.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.th.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.tr.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.ur.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.vi.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    },
+    "pages/mcp/index.zh.yml": {
+        "authentication": {
+            "hash": "319bd6217a4c02d4002816599e21d735",
+            "engine": "syrtis"
+        },
+        "column.description": {
+            "hash": "34c9958e5d2180ef0358a8dc6280bcb7",
+            "engine": "syrtis"
+        },
+        "column.name": {
+            "hash": "c44f3162ee59c114cfd1feb32d6a32ea",
+            "engine": "syrtis"
+        },
+        "column.type": {
+            "hash": "0cbfb00271663e4b2d674541e9e0bdf4",
+            "engine": "syrtis"
+        },
+        "intro": {
+            "hash": "8a4dc95ed85e5f07d58a41c9edc939b2",
+            "engine": "syrtis"
+        },
+        "no_tools": {
+            "hash": "0f95f026b82f953718155c0e9e616db4",
+            "engine": "syrtis"
+        },
+        "page_icon": {
+            "hash": "e340be6c4de50ff4ba9e06ee4393caf2",
+            "engine": "syrtis"
+        },
+        "page_title": {
+            "hash": "b3630f5d0e8d3188be64981bffa9c418",
+            "engine": "syrtis"
+        },
+        "read_only": {
+            "hash": "2c4d2dbb198a23c433e00023abe86b78",
+            "engine": "syrtis"
+        },
+        "required": {
+            "hash": "f97277c816a639496e95af6134ee8507",
+            "engine": "syrtis"
+        },
+        "section_arguments": {
+            "hash": "aa3909df3914b44fa18feee600d7a609",
+            "engine": "syrtis"
+        },
+        "section_endpoint": {
+            "hash": "259c620197c71ee1ff07a6b53a4930f8",
+            "engine": "syrtis"
+        },
+        "section_tools": {
+            "hash": "4e73c7594919dda0488d4224df998518",
+            "engine": "syrtis"
+        }
+    }
+}
