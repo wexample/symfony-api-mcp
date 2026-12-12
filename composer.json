@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-api-mcp",
   "description": "The application's api as an MCP server, at /api/mcp, its tools declared on services",
-  "version": "7.0.1",
+  "version": "7.0.2",
   "type": "symfony-bundle",
   "license": "MIT",
   "require": {
