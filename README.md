@@ -1,6 +1,6 @@
 # symfony-api-mcp
 
-Version: 7.0.4
+Version: 7.0.5
 
 The application's api as an MCP server, at /api/mcp, its tools declared on services
 
