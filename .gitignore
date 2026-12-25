@@ -39,4 +39,5 @@ coverage*.lcov
 
 # Tests
 /tests/Fixtures/App/var/
+/tests/Fixtures/App/config/reference.php
 .phpunit.result.cache
