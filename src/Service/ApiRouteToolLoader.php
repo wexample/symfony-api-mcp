@@ -15,6 +15,10 @@ use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\HttpKernel\HttpKernelInterface;
 use Symfony\Component\Routing\Route;
 use Symfony\Component\Routing\RouterInterface;
+use Symfony\Component\Security\Core\Authentication\Token\NullToken;
+use Symfony\Component\Security\Core\Authentication\Token\Storage\TokenStorageInterface;
+use Symfony\Component\Security\Core\Authorization\AccessDecisionManagerInterface;
+use Symfony\Component\Security\Http\AccessMapInterface;
 use Wexample\SymfonyApi\Security\AbstractApiTokenHandler;
 use Wexample\SymfonyApi\Service\ApiDocumentationService;
 use Wexample\SymfonyApiMcp\Attribute\McpToolRoute;
@@ -48,6 +52,9 @@ final readonly class ApiRouteToolLoader implements LoaderInterface
         private RouterInterface $router,
         private HttpKernelInterface $kernel,
         private RequestStack $requestStack,
+        private AccessMapInterface $accessMap,
+        private AccessDecisionManagerInterface $accessDecisionManager,
+        private TokenStorageInterface $tokenStorage,
         // None where the api is not documented: the path variables alone, a body as given.
         private ?ApiDocumentationService $documentation = null,
     ) {
@@ -222,9 +229,12 @@ final readonly class ApiRouteToolLoader implements LoaderInterface
         $forwarded = self::FORWARDED_HEADERS;
         $bodiless = self::BODILESS_METHODS;
         $toolAttribute = self::REQUEST_ATTRIBUTE_TOOL;
+        $accessMap = $this->accessMap;
+        $accessDecisionManager = $this->accessDecisionManager;
+        $tokenStorage = $this->tokenStorage;
 
         // Bound to the reference handler's scope: handed the arguments as given.
-        return Closure::bind(static function (array $arguments) use ($name, $tool, $method, $query, $pathVariables, $router, $kernel, $requestStack, $forwarded, $bodiless, $toolAttribute): mixed {
+        return Closure::bind(static function (array $arguments) use ($name, $tool, $method, $query, $pathVariables, $router, $kernel, $requestStack, $forwarded, $bodiless, $toolAttribute, $accessMap, $accessDecisionManager, $tokenStorage): mixed {
             unset($arguments['_session'], $arguments['_request']);
 
             $path = array_intersect_key($arguments, array_flip($pathVariables));
@@ -265,6 +275,16 @@ final readonly class ApiRouteToolLoader implements LoaderInterface
             // left it: what the action reads its account from.
             if ($main?->attributes->has(AbstractApiTokenHandler::REQUEST_ATTRIBUTE_TOKEN)) {
                 $request->attributes->set(AbstractApiTokenHandler::REQUEST_ATTRIBUTE_TOKEN, $main->attributes->get(AbstractApiTokenHandler::REQUEST_ATTRIBUTE_TOKEN));
+            }
+
+            // The action is called from inside the MCP request, which the
+            // firewall does not look at a second time: the rule an application
+            // wrote for the action's own address (access_control) is asked
+            // here, as the firewall asks it of a request coming from outside.
+            [$attributes] = $accessMap->getPatterns($request);
+
+            if ($attributes && ! $accessDecisionManager->decide($tokenStorage->getToken() ?? new NullToken(), $attributes, $request, null, true)) {
+                throw new ToolCallException('403: Access Denied.');
             }
 
             $response = $kernel->handle($request, HttpKernelInterface::SUB_REQUEST);

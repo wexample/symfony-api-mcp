@@ -69,6 +69,31 @@ class McpServerTest extends WebTestCase
         $this->assertStringStartsWith('400:', $failed['result']['content'][0]['text']);
     }
 
+    /**
+     * An action an application keeps for one role by a rule on its address
+     * (access_control) is kept as much when it is called as a tool: the call
+     * is refused, and the action not run.
+     */
+    public function testAToolIsHeldToTheRuleOfTheAddressItCalls(): void
+    {
+        $this->rpc('initialize', [
+            'protocolVersion' => '2025-06-18',
+            'capabilities' => new \stdClass(),
+            'clientInfo' => ['name' => 'test', 'version' => '1'],
+        ]);
+        $this->rpc('notifications/initialized', notification: true);
+
+        $refused = $this->rpc('tools/call', ['name' => 'api_kept_secret', 'arguments' => new \stdClass()]);
+
+        $this->assertTrue($refused['result']['isError']);
+        $this->assertStringStartsWith('403:', $refused['result']['content'][0]['text']);
+        $this->assertStringNotContainsString('only a keeper', json_encode($refused));
+
+        // An address no rule keeps is called as before.
+        $open = $this->rpc('tools/call', ['name' => 'api_echo', 'arguments' => ['word' => 'hey']]);
+        $this->assertSame(['said' => 'hey'], $open['result']['structuredContent'] ?? json_decode($open['result']['content'][0]['text'], true));
+    }
+
     public function testThePageSaysWhereHowAndWhichTools(): void
     {
         $documentation = self::getContainer()->get('test.mcp_documentation');

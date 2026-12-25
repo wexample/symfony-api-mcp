@@ -13,4 +13,8 @@ services:
 
     # The api's actions marked #[McpToolRoute] served as tools: a loader the
     # MCP bundle runs as it fills the registry (autoconfigured, `mcp.loader`).
-    Wexample\SymfonyApiMcp\Service\ApiRouteToolLoader: ~
+    Wexample\SymfonyApiMcp\Service\ApiRouteToolLoader:
+        arguments:
+            # The rules the application wrote on its addresses: an action called
+            # as a tool is asked them as if it were called from outside.
+            $accessMap: '@security.access_map'

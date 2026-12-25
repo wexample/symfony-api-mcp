@@ -30,6 +30,14 @@ class EchoController
         return new JsonResponse(['nothing' => true, 'query' => $request->query->all()]);
     }
 
+    /** An action the application keeps for one role, by a rule on its address. */
+    #[Route('/api/kept/secret', name: 'api_kept_secret', methods: ['GET'])]
+    #[McpToolRoute]
+    public function kept(): JsonResponse
+    {
+        return new JsonResponse(['secret' => 'only a keeper reads this']);
+    }
+
     #[Route('/api/unlisted', name: 'api_unlisted', methods: ['GET'])]
     public function unlisted(): JsonResponse
     {

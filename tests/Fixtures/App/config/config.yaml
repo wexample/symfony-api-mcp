@@ -13,3 +13,8 @@ services:
   test.mcp_documentation:
     alias: Wexample\SymfonyApiMcp\Service\McpDocumentationService
     public: true
+
+# An address kept for one role, as an application writes it.
+security:
+  access_control:
+    - { path: ^/api/kept, roles: ROLE_KEEPER }
